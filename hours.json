@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-09-28T17:38:36.074Z",
+  "updatedAt": "2026-12-25T15:39:56.331Z",
   "days": [
     {
       "name": "Maanantai",
@@ -31,17 +31,17 @@
     },
     {
       "name": "Perjantai",
-      "isClosed": false,
-      "open": "10:30",
-      "close": "00:00",
-      "exception": null
+      "isClosed": true,
+      "open": null,
+      "close": null,
+      "exception": "Joulupäivä"
     },
     {
       "name": "Lauantai",
       "isClosed": false,
-      "open": "10:30",
+      "open": "13:00",
       "close": "00:00",
-      "exception": null
+      "exception": "Tapaninpäivä"
     },
     {
       "name": "Sunnuntai",
