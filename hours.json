@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T15:39:56.331Z",
+  "updatedAt": "2026-12-29T04:36:55.016Z",
   "days": [
     {
       "name": "Maanantai",
@@ -26,22 +26,22 @@
       "name": "Torstai",
       "isClosed": false,
       "open": "10:30",
-      "close": "22:00",
-      "exception": null
+      "close": "00:00",
+      "exception": "Uudenvuoden aatto"
     },
     {
       "name": "Perjantai",
-      "isClosed": true,
-      "open": null,
-      "close": null,
-      "exception": "Joulupäivä"
+      "isClosed": false,
+      "open": "13:00",
+      "close": "00:00",
+      "exception": "Uudenvuoden päivä"
     },
     {
       "name": "Lauantai",
       "isClosed": false,
-      "open": "13:00",
+      "open": "10:30",
       "close": "00:00",
-      "exception": "Tapaninpäivä"
+      "exception": null
     },
     {
       "name": "Sunnuntai",
